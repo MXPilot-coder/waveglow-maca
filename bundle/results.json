@@ -1,0 +1,40 @@
+{
+  "source": {
+    "repository_url": "https://github.com/NVIDIA/waveglow",
+    "commit": "8afb643df59265016af6bd255c7516309d675168",
+    "license": "BSD-3-Clause"
+  },
+  "project": "WaveGlow",
+  "description": "WaveGlow · MetaX C550 | FP32 可逆流的前向、反算及精度设置恢复。含补丁、可复现输入、离线校验与本机实测记录。限定范围研究版。",
+  "group": "Audio",
+  "tier": "paired-local",
+  "execution": "local_on_c550",
+  "snapshot": "2026-12-22",
+  "plan_sha256": "1b196c65dc5987b8c2636a750b3a79fc6b00796ee22e24485e3ab115dbc6910f",
+  "original_harness_sha256": "1f3aedb0fdbb3e34bdd893cc30f908e20c073ffefb36ea7f137c657c5c8986d0",
+  "official_e2": false,
+  "official_e3": false,
+  "value": 67.5,
+  "dimensions": [
+    3,
+    3,
+    3,
+    2,
+    2
+  ],
+  "score_kind": "registered",
+  "checks": {
+    "stock": {
+      "passed": true,
+      "rc": 1,
+      "elements": 0,
+      "max_abs": null
+    },
+    "patched": {
+      "passed": true,
+      "rc": 0,
+      "elements": 73728,
+      "max_abs": 1.2319645066316554e-06
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "run_id": "c550-waveglow-20261228",
+  "source": {
+    "repository_url": "https://github.com/NVIDIA/waveglow",
+    "commit": "8afb643df59265016af6bd255c7516309d675168",
+    "license": "BSD-3-Clause"
+  },
+  "evidence": {
+    "execution": "local_on_c550",
+    "status": "measured",
+    "outcome": "bounded_local_pass",
+    "review": "paired-local",
+    "formal_e2": false,
+    "performance_claim": false
+  },
+  "files": [
+    {
+      "path": "candidate.diff",
+      "kind": "source_diff",
+      "sha256": "2d3dc50680948eca0c3b2d5f5fb59324a9cfab4035bfbfdc60c3ea42045b1a3b",
+      "size_bytes": 2065
+    },
+    {
+      "path": "environment.json",
+      "kind": "environment",
+      "sha256": "8549bf95557c5e694639845fb7c1caf369b918f694ac7ad6a31d72a37725af5f",
+      "size_bytes": 595
+    },
+    {
+      "path": "evaluate.py",
+      "kind": "source_code",
+      "sha256": "3ea1c0fc782939639c1fe82814b3be5a7ad4ceca48ead8fbb0ee96954d1b3c65",
+      "size_bytes": 7558
+    },
+    {
+      "path": "EVALUATION.md",
+      "kind": "documentation",
+      "sha256": "e45b9c1795d683c42f18716d2ff7ba44ad9b3d022e3fdc03e1b926fbdd1b5f0b",
+      "size_bytes": 2079
+    },
+    {
+      "path": "EVALUATION.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "8c7c97ff77996acfd5d5872be3f4ae6ed37bb18233790e46a78ed36806aba72c",
+      "size_bytes": 2065
+    },
+    {
+      "path": "LICENSE",
+      "kind": "license",
+      "sha256": "eb33c9b8cea7fcf23cc051c48bd54d90a33c33c6784a86cf1972c840ef2e9c4f",
+      "size_bytes": 1518
+    },
+    {
+      "path": "README.md",
+      "kind": "documentation",
+      "sha256": "0091c3ec4e6c21252faca0bed4b8e51f57640fef8d35f2bc893535621e3be064",
+      "size_bytes": 2490
+    },
+    {
+      "path": "README.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "0a7717f6f8f4f441832963da3acf54fd628dbf49f04eb629c9325e01c86dc808",
+      "size_bytes": 2475
+    },
+    {
+      "path": "records/patched.json",
+      "kind": "correctness_report",
+      "sha256": "8629b40ffd89990b8244b70aaeb410bea371dd589a990ffbc635e30ffd74fe3c",
+      "size_bytes": 2190
+    },
+    {
+      "path": "records/stock.json",
+      "kind": "correctness_report",
+      "sha256": "a0ab4f8afc36f4efb7b2b29794078c296ba740835a88ae6335c1927de80967e4",
+      "size_bytes": 421
+    },
+    {
+      "path": "requirements.txt",
+      "kind": "environment",
+      "sha256": "4178602ea0ecba8bad546820fa78f39599d4c49adb7538d84ea86a0dcf0fd280",
+      "size_bytes": 55
+    },
+    {
+      "path": "results.json",
+      "kind": "correctness_report",
+      "sha256": "aabfb47ff361ad29e393e0c628a0527012d077db5165ffb6ad345c67c5f9eb19",
+      "size_bytes": 1073
+    },
+    {
+      "path": "test-suite.json",
+      "kind": "manifest",
+      "sha256": "e6abb8114d33c21f360d178fd2c67cb96a72c9c5d077507452255c898279da25",
+      "size_bytes": 1671
+    },
+    {
+      "path": "tests/case.py",
+      "kind": "source_code",
+      "sha256": "09fa102572148a2cf5563fc3770f62d6b3278c3aafcfe473fd04010f9a75cc87",
+      "size_bytes": 9033
+    },
+    {
+      "path": "tests/verify.py",
+      "kind": "source_code",
+      "sha256": "90c9f057f9e9babe1e646100a58c167304615b81c5b0ba288776bd01675436f2",
+      "size_bytes": 2705
+    }
+  ],
+  "manifest_sha256": "c3f10b3c81a7b247fefbe38e8c6e6de4c3710cd926d84410c4dd52571a220d5a"
+}

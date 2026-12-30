@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "project": "waveglow",
+  "source": {
+    "repository_url": "https://github.com/NVIDIA/waveglow",
+    "commit": "8afb643df59265016af6bd255c7516309d675168",
+    "license": "BSD-3-Clause"
+  },
+  "archive_sha256": "21c67edcb604a15d345f10032ceba5057c2700b44429b9b0956a066d99ee20a0",
+  "after": {
+    "stock": {
+      "glow.py": "25765f6b1bd50ef5a2cd705c5ace4b1ca70713a4e382c248de7a34f4437e255a"
+    },
+    "candidate": {
+      "glow.py": "8dbcb3ccc2bc0a309704b5f0bc715db23c22684545ce76bf14787b71d32b7026"
+    }
+  },
+  "frames": {},
+  "evaluator": "evaluate.py",
+  "result": "results.json",
+  "command": "python3 -IB evaluate.py --run --archive upstream.tar.gz",
+  "entry": "verify.py",
+  "marker": "ACCEPTANCE_CHECKS_OK",
+  "fixtures": [
+    {
+      "type": "seeded_python",
+      "path": "tests/case.py",
+      "sha256": "09fa102572148a2cf5563fc3770f62d6b3278c3aafcfe473fd04010f9a75cc87"
+    }
+  ],
+  "cases": [
+    {
+      "id": "stock",
+      "variant": "stock",
+      "driver": "paired",
+      "seed": 231219,
+      "expected_rc": 1,
+      "required": true,
+      "zh": "核对原版阻塞",
+      "en": "Confirm the original baseline failure",
+      "failure_contains": [
+        "nvrtc compilation failed"
+      ],
+      "reject": [],
+      "require_over": false
+    },
+    {
+      "id": "patched",
+      "variant": "candidate",
+      "driver": "paired",
+      "seed": 231219,
+      "expected_rc": 0,
+      "required": true,
+      "zh": "核对设备输出、CPU 参考和退出状态",
+      "en": "Check device output, CPU reference and exit status",
+      "failure_contains": [],
+      "reject": [],
+      "require_over": false
+    }
+  ]
+}

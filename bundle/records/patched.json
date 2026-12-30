@@ -1,0 +1,94 @@
+{
+  "id": "patched",
+  "variant": "candidate",
+  "seed": 231219,
+  "rc": 0,
+  "comparisons": [
+    {
+      "count": 18432,
+      "max_abs": 8.557714481494116e-07,
+      "over": 0,
+      "reference": "181172db83c88df5a036badbc7fef6ae842b13602d2b4935d795948d4f58808a",
+      "actual": "a57610906796b3892b0207676b460b18d2a5220e68cc19a9f8357c13eacea25c",
+      "device": "cuda:0",
+      "negative": [
+        true,
+        true,
+        true
+      ],
+      "seed": 1903,
+      "shape": [
+        2,
+        3,
+        3072
+      ]
+    },
+    {
+      "count": 18432,
+      "max_abs": 8.011290932863346e-07,
+      "over": 0,
+      "reference": "c30b8c0c3136c16d3682e2563162b751ae09abc3eb1c98492ce22a0f68f19dde",
+      "actual": "1e3803920baaad219cddf37c8deeb80313d8de1a8d6830c958c592da5280415d",
+      "device": "cuda:0",
+      "negative": [
+        true,
+        true,
+        true
+      ],
+      "seed": 7107,
+      "shape": [
+        2,
+        3,
+        3072
+      ]
+    },
+    {
+      "count": 18432,
+      "max_abs": 1.2319645066316554e-06,
+      "over": 0,
+      "reference": "57f42d53f80daa3e0f39624dc775ff62a79e32070be18b33d3f4a23cfddf1a08",
+      "actual": "6bcf7ad74ea353e19084821e751d7c6efb4c29ea26d2cdc6575b5d16ae829a37",
+      "device": "cuda:0",
+      "negative": [
+        true,
+        true,
+        true
+      ],
+      "seed": 231219,
+      "shape": [
+        2,
+        3,
+        3072
+      ]
+    },
+    {
+      "count": 18432,
+      "max_abs": 1.046931738191148e-06,
+      "over": 0,
+      "reference": "f753b6a9fb42e54cf332a9dce93ac5352fd38db3c3b78dc6bbf692ba73518fb1",
+      "actual": "c6684fba368e406bb4c72c91b1913233841a827145d9f3747da30fe539c1de68",
+      "device": "cuda:0",
+      "negative": [
+        true,
+        true,
+        true
+      ],
+      "seed": 231290,
+      "shape": [
+        2,
+        3,
+        3072
+      ]
+    }
+  ],
+  "original_log_sha256": "2371ca0b493e4eaa1f7225a5430fdbd20076fb2370b24a1e6d3b86a12b2fdbd9",
+  "original_receipt_sha256": "0eacb685df0d9acd0ace053d9425741f6eee89c68a2c30fccc9437552d6f2660",
+  "seeds": [
+    1903,
+    7107,
+    231219,
+    231290
+  ],
+  "start": "2026-12-22T05:49:32+00:00",
+  "end": "2026-12-22T05:50:00+00:00"
+}
